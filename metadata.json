@@ -1,0 +1,5 @@
+{
+  "name": "Resume Impact Predictor",
+  "description": "An AI-powered tool that analyzes your resume from a recruiter's perspective, predicting its impact and offering actionable improvements.",
+  "requestFramePermissions": []
+}
